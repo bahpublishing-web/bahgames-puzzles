@@ -1,16 +1,16 @@
 {
-  "id": "today-2026-12-30-new-year-cities-001",
-  "topic": "New Year's Eve Cities",
-  "difficulty": "Medium",
+  "id": "today-2026-12-30-rose-parade-001",
+  "topic": "The Rose Parade",
+  "difficulty": "Easy",
   "answers": [
-    "SYDNEY",
-    "TOKYO",
-    "DUBAI",
-    "PARIS",
-    "LONDON"
+    "FLOAT",
+    "ROSES",
+    "BAND",
+    "HORSE",
+    "PETALS"
   ],
   "active": true,
   "completionMessage": {
-    "text": "The countdown to 2027 is underway! On New Year’s Eve, cities around the world will welcome the new year with countdowns, fireworks and celebrations across time zones."
+    "text": "Pasadena is preparing for the 138th Rose Parade on New Year’s Day, featuring spectacular floral floats, marching bands and equestrian performances."
   }
 }
