@@ -1,18 +1,13 @@
 {
-  "id": "today-2026-12-29-nike-dialog-test-001",
-  "topic": "Nike",
-  "difficulty": "Medium",
+  "id": "today-2026-12-29-new-years-resolutions-001",
+  "topic": "New Year's Resolutions",
+  "difficulty": "Easy",
   "answers": [
-    "SWOOSH",
-    "JORDAN",
-    "AIR",
-    "DUNK",
-    "CORTEZ"
+    "SAVE",
+    "READ",
+    "WALK",
+    "LEARN",
+    "SLEEP"
   ],
-  "active": true,
-  "completionMessage": {
-    "text": "DEMO SALE: Imagine 40% off at Nike.com! This is a test message, not an actual Nike promotion.",
-    "url": "https://www.nike.com/",
-    "buttonLabel": "Visit Nike.com"
-  }
+  "active": true
 }
