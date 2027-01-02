@@ -1,16 +1,16 @@
 {
-  "id": "today-2027-01-01-polar-bear-plunge-001",
-  "topic": "Polar Bear Plunge",
+  "id": "today-2027-01-01-quadrantid-shower-001",
+  "topic": "Quadrantid Shower",
   "difficulty": "Easy",
   "answers": [
-    "SPLASH",
-    "SHIVER",
-    "TOWEL",
-    "WAVES",
-    "CHILLY"
+    "METEOR",
+    "DAWN",
+    "DEBRIS",
+    "EARTH",
+    "SKY"
   ],
   "active": true,
   "completionMessage": {
-    "text": "Thousands of brave swimmers are welcoming 2027 by plunging into icy waters in the annual New Year's Day Polar Bear Plunge."
+    "text": "Nature's fireworks are coming! The Quadrantid meteor shower is expected to peak January 3–4, lighting up the night sky with shooting stars."
   }
 }
