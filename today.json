@@ -1,16 +1,16 @@
 {
-  "id": "today-2026-12-30-rose-parade-001",
-  "topic": "The Rose Parade",
+  "id": "today-2027-01-01-polar-bear-plunge-001",
+  "topic": "Polar Bear Plunge",
   "difficulty": "Easy",
   "answers": [
-    "FLOAT",
-    "ROSES",
-    "BAND",
-    "HORSE",
-    "PETALS"
+    "SPLASH",
+    "SHIVER",
+    "TOWEL",
+    "WAVES",
+    "CHILLY"
   ],
   "active": true,
   "completionMessage": {
-    "text": "Pasadena is preparing for the 138th Rose Parade on New Year’s Day, featuring spectacular floral floats, marching bands and equestrian performances."
+    "text": "Thousands of brave swimmers are welcoming 2027 by plunging into icy waters in the annual New Year's Day Polar Bear Plunge."
   }
 }
